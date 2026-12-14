@@ -22,3 +22,9 @@ npm-debug.log*
 Thumbs.db
 .vscode/*
 !.vscode/extensions.json
+
+# Local tool configuration
+.code0/
+
+# Uploaded property media
+server/uploads/
